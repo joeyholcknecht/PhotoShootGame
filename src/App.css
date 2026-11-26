@@ -14,7 +14,7 @@ body {
   background-size: cover;
   background-position: center;
   text-align: center;
-  cursor: url("/images/camera-cursor.png") 32 32, crosshair;
+  cursor: url("/images/cursor.png") 32 32, crosshair;
 }
 
 h1 {
