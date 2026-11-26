@@ -12,5 +12,6 @@ const allowJsxInJsFiles = {
 }
 
 export default defineConfig({
+  base: './',
   plugins: [allowJsxInJsFiles, react()],
 })

@@ -18,17 +18,17 @@ function App() {
   const [position, setPosition] = useState(-20); 
   const [photoTaken, setPhotoTaken] = useState(false); 
 
-  
+
   useEffect(() => {
     const timer = setInterval(() => {
       setPosition((oldPosition) => oldPosition + 0.4);
     }, 20);
 
-    
+  
     return () => clearInterval(timer);
   }, []);
 
-  
+
   useEffect(() => {
     if (position > 100) {
       setRound(round + 1);
@@ -42,14 +42,14 @@ function App() {
   function takePicture() {
     if (photoTaken) return; 
 
-    const sound = new Audio("/sounds/camera-shutter.mp3");
+    const sound = new Audio("sounds/camera-shutter.mp3");
     sound.play();
 
     setScore(score + 1);
     setPhotoTaken(true);
   }
 
-  
+
   return (
     <div className="game">
       <h1>Score: {score}</h1>
@@ -57,7 +57,7 @@ function App() {
       <p className="instructions">Click the animal to take its picture!</p>
 
       <img
-        src={"/images/" + animal}
+        src={"images/" + animal}
         alt="animal"
         className="animal"
         style={{ left: position + "%" }}
