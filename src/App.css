@@ -1,0 +1,61 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+
+.game {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("/images/background.avif");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  cursor: crosshair;
+}
+
+h1 {
+  margin: 0;
+  padding-top: 20px;
+  font-size: 60px;
+  color: navy;
+}
+
+
+h2 {
+  margin: 10px 0;
+  font-size: 28px;
+  color: navy;
+}
+
+
+.instructions {
+  display: inline-block;
+  margin: 0;
+  padding: 6px 16px;
+  color: white;
+  background-color: navy;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+
+.animal {
+  position: absolute;
+  bottom: 8%;
+  height: 35vh;
+}
+
+
+.message {
+  position: absolute;
+  bottom: 50%;
+  width: 100%;
+  font-size: 36px;
+  font-weight: bold;
+  color: gold;
+  text-shadow: 2px 2px 4px black;
+}
